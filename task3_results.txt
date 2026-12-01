@@ -1,0 +1,21 @@
+Candidate Models Validation F1-Scores:
+- KNN (n_neighbors=3): 0.149
+- KNN (n_neighbors=5): 0.092
+- KNN (n_neighbors=9): 0.052
+- Decision Tree (max_depth=3): 0.034
+- Decision Tree (max_depth=5): 0.067
+- Decision Tree (max_depth=8): 0.115
+
+Chosen Classifier: KNN (n_neighbors=3) (Validation F1: 0.149)
+
+Final Test Evaluation:
+Confusion matrix:
+[[779  22]
+ [ 91  13]]
+Precision: 0.371
+Recall: 0.125
+F1-score: 0.187
+ROC-AUC: 0.583
+
+Conclusion:
+Because the dataset is imbalanced with far fewer 'yes' cases, the model tends to have a high number of false negatives, resulting in low recall. This means many actual potential subscribers are missed by the classifier. Improving recall would require handling class imbalance or tuning decision thresholds.
